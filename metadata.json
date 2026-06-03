@@ -1,0 +1,6 @@
+{
+  "name": "Shree Swaminarayan Mandir Surat Rampura",
+  "description": "શ્રી સ્વામિનારાયણ મંદિર, રામપુરા, સુરત - ભવ્ય, આધ્યાત્મિક અને દિવ્ય દર્શન અને બુકિંગ અનુભવ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
